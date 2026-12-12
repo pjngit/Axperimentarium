@@ -9,7 +9,7 @@ Free. By Peter Juul Noer. Built on Unda, the real-time audio engine from [Drylan
 
 ![The pedalboard](docs/screenshots/pedalboard.webp)
 
-**[Download v0.1 for Windows (64-bit)](https://github.com/pjngit/Axperimentarium/releases/latest)**
+**[Download v0.2 for Windows (64-bit)](https://github.com/pjngit/Axperimentarium/releases/latest)**
 
 ---
 
@@ -95,7 +95,7 @@ Money Mic 87, Cardi-Oh 414). 33 cabinet IRs are bundled.
 
 ## Getting started
 
-You need Windows 10 or 11 (64-bit) and an audio interface. ASIO gives the lowest latency; WASAPI works without a driver.
+You need Windows 10 or 11 (64-bit), a processor with AVX2 (most PCs from 2015 on) and an audio interface. ASIO gives the lowest latency; WASAPI works without a driver.
 
 1. Download the zip from [Releases](https://github.com/pjngit/Axperimentarium/releases/latest) and unzip it anywhere.
 2. Run `Axperimentarium.exe`.
@@ -107,6 +107,9 @@ Click **More info**, then **Run anyway**.
 
 **Set CALIBRATION once.** Under SETTINGS, press **Measure**, play your hardest chord, then **Apply**. This tells the rig how
 hot your interface's input is, so the amps break up when they should.
+
+**Want to play along with a video?** Under SETTINGS, tick **PLAY ALONG** and pick the Windows device the video plays on.
+Its sound then comes out of your interface with the rig.
 
 **Crackles or dropouts?** Stop, raise the block size in SETTINGS (64 or 128) and start again. Leave **Threads** on Auto
 unless your machine has few cores.

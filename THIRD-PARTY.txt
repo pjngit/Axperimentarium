@@ -21,33 +21,33 @@ Eigen (used by Neural Amp Modeler Core)
   https://gitlab.com/libeigen/eigen and the licence at
   https://www.mozilla.org/MPL/2.0/
 
-Dear ImGui, cimgui and ImGui.NET (the interface)
+Dear ImGui (the interface)
   https://github.com/ocornut/imgui
-  https://github.com/cimgui/cimgui
-  https://github.com/ImGuiNET/ImGui.NET
-  Copyright (c) 2014-2023 Omar Cornut; (c) cimgui contributors;
-  (c) 2017 Eric Mellino and ImGui.NET contributors
+  Copyright (c) 2014-2026 Omar Cornut
   MIT licence (text below)
+  Includes stb_rect_pack, stb_textedit and stb_truetype by Sean Barrett
+  (public domain / MIT).
 
-Silk.NET (windowing, input, OpenGL)
-  https://github.com/dotnet/Silk.NET
-  Copyright (c) 2019-2023 .NET Foundation and Contributors
-  MIT licence (text below)
-
-GLFW (glfw3.dll)
+GLFW (window, input, OpenGL context)
   https://www.glfw.org
   Copyright (c) 2002-2006 Marcus Geelnard; (c) 2006-2019 Camilla Lowy
-  zlib/libpng licence
+  zlib/libpng licence (text below)
 
-SDL2 (SDL2.dll)
-  https://www.libsdl.org
-  Copyright (C) 1997-2023 Sam Lantinga
-  zlib licence
-
-.NET runtime and libraries
-  https://github.com/dotnet/runtime
-  Copyright (c) .NET Foundation and Contributors
+yyjson (reads and writes presets and settings)
+  https://github.com/ibireme/yyjson
+  Copyright (c) 2020 YaoYuan
   MIT licence (text below)
+
+miniz (reads zip files)
+  https://github.com/richgel999/miniz
+  Copyright 2013-2014 RAD Game Tools and Valve Software
+  Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC
+  MIT licence (text below)
+
+Microsoft Visual C++ runtime (msvcp140.dll, msvcp140_atomic_wait.dll,
+vcruntime140.dll, vcruntime140_1.dll)
+  Copyright (c) Microsoft Corporation
+  Redistributed unmodified under the Microsoft Visual Studio licence terms.
 
 
 Bundled impulses
@@ -86,8 +86,8 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-The zlib licence (GLFW, SDL2)
------------------------------
+The zlib licence (GLFW)
+-----------------------
 This software is provided 'as-is', without any express or implied warranty.
 In no event will the authors be held liable for any damages arising from the
 use of this software.
